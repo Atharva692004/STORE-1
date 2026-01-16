@@ -1,0 +1,47 @@
+*.zip
+Docs/ReactSpringBootStoreApp Backend.zip
+target/
+build/
+
+# Node
+node_modules/
+.next/
+out/
+dist/
+.npm
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+.env
+*.egg-info/
+.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Coverage
+coverage/
+.coverage
+htmlcov/
